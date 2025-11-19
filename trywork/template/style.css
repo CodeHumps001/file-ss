@@ -1,0 +1,461 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    overflow-x: hidden;
+}
+
+.active {
+    display: flex;
+    
+}
+.hidden{
+    display: none;
+}
+.c{
+    width: 100vw;
+    display: flex;
+    justify-content: end;
+    position: relative;
+}
+.header{
+    width: 100vw;
+    padding: 20px 100px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    position: sticky;
+    margin-top: 10px;
+    z-index: 100000;
+    background-color: #fff;
+    
+}
+
+.header h1{
+    font-size: 30px;
+    color: yellowgreen;
+}
+
+.navbar {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: rgb(20, 33, 1);
+    transition: all .5s;
+    font-weight: bold;
+}
+
+.navbar a:hover{
+    color: yellowgreen;
+}
+
+.btn{
+    padding: 15px 30px;
+    border: none;
+    border-radius:30px;
+    font-size: 14px;
+    font-weight: bolder;
+    transition: all 0.5s;
+
+}
+.btn:hover{
+    background-color: yellowgreen;
+    color: rgb(20, 33, 1);
+}
+.actions{
+    display: flex;
+    gap: 10px;
+}
+.humburger{
+    padding: 5px;
+    width: 40px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    transition: border .4s;
+    cursor: pointer;
+}
+.humburger:hover{
+    border: 2px solid orange;
+    border-radius: 11px;
+}
+
+.humburger span{
+    height: 7px;
+    width: 30px;
+
+    background-color: orange;
+}
+.showNav .btn{
+    display: block;
+    padding: 7px 12px;
+}
+.showNav{
+    /* display: flex; */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 180px;
+    height: 80vh;
+    background: grey;
+   
+    position: fixed;
+    right: 0;
+    /* top: 10px; */
+    animation: slide-in ease-in .2s forwards;
+    
+
+}
+@keyframes slide-in {
+    0%{
+        transform: translate(100%);
+    }
+    100%{
+        transform: translate(0%);
+    }
+}
+
+.showNav .navbar{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+}
+.showNav .navbar a{
+    text-align: left;
+    width: 100%;
+    padding: 10px;
+    color: #fff;
+}
+.showNav .navbar a:hover{
+    background-color: orange;
+}
+.first-page{
+    width: 100vw;
+    height: 90vh;
+    padding: 40px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto;
+}
+.message-container ,
+.section-image{
+    width: 45%;
+    height: 450px;
+
+}
+.message-container{
+    padding: 20px 30px;
+}
+
+
+.message-container h3{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.message-container h1{
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+.message-container p{
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 80%;
+    margin-bottom: 15px;
+}
+
+.message-me {
+    display: flex;
+    gap: 20px;
+}
+
+.message-me a{
+    padding: 8px 15px;
+    border-radius: 11px;
+   color: rgb(20, 33, 1);
+   text-decoration: none;
+   font-size: 18px;
+   font-weight: bold;
+}
+.contact{
+    background: rgb(220, 219, 219);
+}
+.projects{
+    background-color: yellowgreen;
+}
+
+.section-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10% 10% 70% 10%;
+    transition: animation .5s;
+    animation: border ease-in 90s infinite;
+    background-color: yellowgreen;
+    color: white;
+}
+@keyframes border {
+    0%{border-radius: 10% 10% 70% 10%;}
+    25%{border-radius: 70% 10% 10% 10%;}
+    50%{border-radius: 10% 70% 10% 10%;}
+    75%{border-radius: 10% 10% 70% 10%;}
+    100%{border-radius: 10% 10% 10% 70%;}
+}
+.section-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    
+}
+
+
+/*About section CSS*/
+.about {
+    padding: 60px 20px;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.secondary-header{
+    font-size: 40px;
+}
+.secondary-header span{
+    color: yellowgreen;
+}
+.about-content{
+    width: 90vw;
+    padding: 20px 30px;
+    display: grid;
+    grid-template-columns: 400px 1fr 1fr;
+    grid-template-rows: 400px;
+    gap: 10px;
+    border-radius: 11px;
+    box-shadow: 15px 10px 50px 0px rgb(194, 194, 194);
+    background-color: rgb(231, 229, 229);
+}
+
+.about-me, .my-profile, .my-skills{
+    padding: 10px;
+}
+
+
+.about-me h1{
+    font-size: 30px;
+    margin-bottom: 15px;
+    color:rgb(62, 94, 0) ;
+    font-weight: 600;
+}
+.about-me  p{
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+
+.my-profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    opacity: .5;
+}
+.my-profile img{
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    
+}
+
+
+
+
+
+
+
+
+
+.my-skills{
+    text-align: left;
+}
+.my-skills p{
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.my-skills h1{
+    font-size: 30px;
+    color:rgb(62, 94, 0) ;
+}
+.my-skills h2{
+    font-size: 24px;
+    color:rgb(62, 94, 0) ;
+    margin-top: 15px;
+}
+.my-skills h3{
+    font-size: 20px;
+    color:rgb(62, 94, 0) ;
+    margin-top: 15px;
+}
+
+
+
+/**Project section CSS**/
+
+.projects-section{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+.projects-container{
+    width: 80vw;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card{
+    width: 300px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 11px;
+    overflow: hidden;
+    transition: all .5s;
+}
+.project-card:hover{
+    transform: scale(.9);
+}
+.project-img{
+    width: 100%;
+    height: 150px;
+    background-color: yellowgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 20px;
+}
+.project-img img{
+    width: 100%;
+    height: 100%;
+}
+.about-project{
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.project-link{
+    margin: 15px;
+    padding: 10px 15px ;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bolder;
+    color: rgb(15, 22, 1);
+    border-radius: 20px;
+    background-color: rgb(211, 209, 209);
+}
+
+/*Contact section CSS*/
+
+.contact-section{
+    width: 100vw;
+    padding: 60px 10px ;
+    background-color: yellowgreen;
+}
+.contact-container{
+    width: 70vw;
+    padding: 20px;
+    border-radius: 11px;
+    display: flex;
+    margin: 0 auto;
+    gap: 30px;
+}
+.form-container{
+    background-color: #fff;
+    width: 45%;
+    height: 500px;
+    padding: 20px;
+     box-shadow: 15px 10px 0px 0px rgb(243, 242, 242);
+    
+}
+.form-container form{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container form label{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: rgb(1, 43, 8);
+}
+.form-container form input{
+    padding: 15px 15px ;
+    border: none;
+    border-bottom: 1.5px solid grey;
+    outline-color: yellowgreen;
+    margin-top: 8px;
+    border-radius: 11px;
+}
+
+.form-container form textarea{
+    height: 150px;
+    max-height: 150px;
+    padding: 10px;
+    overflow-y: scroll;
+    outline-color: yellowgreen;
+    resize: none;
+    border: none;
+}
+.sub{
+    margin-top: 20px;
+    width: 200px;
+}
+.sub button{
+    padding: 12px 15px ;
+    background-color: yellowgreen;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(3, 31, 3);
+    border-radius: 20px;
+    border: none;
+    transition: all .4s;
+}
+.sub button:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.contact-details{
+    padding: 20px;
+}
+
+.contact-details h1{
+    font-size: 50px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.contact-details p{
+    font-size: 18px;
+}

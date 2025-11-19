@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice JS</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, rgb(44, 12, 105), rgb(12, 68, 105));
+            font-size: 40px;
+            font-family: sans-serif;
+            font-weight: 500;
+            color: #fff;
+            padding: 20px;
+        }
+        .container p {
+            text-align: center;
+        }
+        .container p span{
+            color: blueviolet;
+            animation: scaler ease-in .4s infinite;
+            margin: 0;
+            padding: 0;
+            
+        }
+        @keyframes scaler {
+            
+            0%{
+                transform: scale(1.1);
+                opacity: 0;
+               
+            }
+            25%{
+                transform: scale(1.2);
+                opacity: .2;
+            }
+            50%{
+                transform: scale(1.2);
+                opacity: .4;
+            }
+            75%{
+                transform: scale(1.6);
+                opacity: .6;
+            }
+            100%{
+                transform: scale(2.0);
+                opacity: 1;
+            }
+        }
+        @media (max-width: 420px){
+             .container{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, rgb(44, 12, 105), rgb(12, 68, 105));
+            font-size: 30px;
+            font-family: sans-serif;
+            font-weight: 900;
+            color: #fff;
+            
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>
+            FUNDAMENTALS OF <span>JAVASCRIPT</span> 
+        </p>
+    </div>
+
+
+
+    <script>
+     
+
+        console.log('Hello world')
+
+        // variables 
+        // let name = 'your name';
+        // name = 'Emma';
+        // name = 'Afia';
+        // console.log(name);
+        
+        // const pet =  'dog';
+        // console.log(pet);
+
+        //Data types
+        // const number = 20; // this is integer
+        // const myName = 'Yaw'; //this is a string
+        // const height = 7.2; // this is decimal, float
+        // const isStudent = true; // booleans
+        // console.log(typeof number)
+        // console.log(typeof myName)
+        // console.log(typeof height)
+        // console.log(typeof isStudent)
+
+
+        //input in javascript
+
+        // const age = prompt('what is your age: '); //output '52'
+
+        // //converting number
+        // console.log(Number(age));
+        // console.log(parseInt(age));
+        // console.log(typeof +age);
+
+        //operators (arithmethic)
+        // addition
+        // const x = 5 + 7;
+        // // sbtraction
+        // const y = 5  - 7;
+        // // division
+        // const z = 5 / 7;
+        // // modulor
+        // const q = 4 % 2;
+        // console.log(x, y, z,q)
+
+        const numberName = 5 / 6;
+        const Multiplication = 4 * '5';
+        const squaredOfNumber = 5**2
+
+        console.log(Math.ceil(numberName))
+        console.log(typeof numberName)
+        console.log(Multiplication , squaredOfNumber)
+
+
+        
+
+
+
+
+
+
+    </script>
+</body>
+</html>

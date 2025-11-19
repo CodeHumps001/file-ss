@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Linking external font-family-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--Linking fontawesome to html to access icons-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <!--linking our external style.css-->
+    <link rel="stylesheet" href="./style.css" />
+    <title>Humps Pub</title>
+  </head>
+  <body>
+    <!--CREATING OUR HEADER COMPONENT-->
+    <header class="header">
+      <!--The logo container-->
+      <div class="logo">
+        <img src="./images/logo.jpg" alt="logo" />
+        <h1>Humps<span>Pub</span></h1>
+      </div>
+
+      <!--The nav container to contain our links-->
+      <nav class="nav-links">
+        <ul>
+          <li class="nav-link">
+            <a href="#hero">Home</a>
+          </li>
+          <li class="nav-link"><a href="">Menu</a></li>
+          <li class="nav-link"><a href="#about">About Us</a></li>
+          <li class="nav-link"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <!--Action container for cart icon and call button-->
+      <div class="actions">
+        <!-- <div class="cart">
+          <span class="cart-count">0</span>
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div> -->
+        <div class="call">
+          <a href="tel:+233591655713"> <i class="fa-solid fa-phone"></i> </a>
+        </div>
+      </div>
+    </header>
+
+    <!--first page-->
+    <main>
+      <section class="hero" id="hero">
+        <!--left container-->
+        <div class="hero-message">
+          <h3 class="welcome">Welcome to</h3>
+          <h1 class="message-header">HumpsPub</h1>
+          <p class="message-paragraph">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus
+            laboriosam repellendus qui, dicta beatae temporibus soluta similique
+            adipisci ut! Earum?
+          </p>
+          <div class="btns">
+            <a href="">Order Now</a>
+            <a href="">Login</a>
+          </div>
+        </div>
+        <!--right container-->
+        <div class="hero-img">
+          <img src="./images/food2.jpg" alt="Food" />
+        </div>
+      </section>
+
+      <!--Popular dishes-->
+      <section class="popular-dishes section">
+        <h1 class="section-header">Our Popular Dishes</h1>
+        <div class="dishes">
+          <a href="">
+            <div class="meal">
+              <img src="./images/food2.jpg" alt="p piza" />
+              <p class="meal-name">Pepperoni Pizza</p>
+            </div>
+          </a>
+
+          <a href="">
+            <div class="meal">
+              <img src="./images/food2.jpg" alt="p piza" />
+              <p class="meal-name">Pepperoni Pizza</p>
+            </div>
+          </a>
+          <a href="">
+            <div class="meal">
+              <img src="./images/food2.jpg" alt="p piza" />
+              <p class="meal-name">Pepperoni Pizza</p>
+            </div>
+          </a>
+          <a href="">
+            <div class="meal">
+              <img src="./images/food2.jpg" alt="p piza" />
+              <p class="meal-name">Pepperoni Pizza</p>
+            </div>
+          </a>
+          <a href="">
+            <div class="meal">
+              <img src="./images/food2.jpg" alt="p piza" />
+              <p class="meal-name">Pepperoni Pizza</p>
+            </div>
+          </a>
+          <a href="">
+            <div class="meal">
+              <img src="./images/food2.jpg" alt="p piza" />
+              <p class="meal-name">Pepperoni Pizza</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!--Why choose Us-->
+      <section class="why section" id="about">
+        <h1 class="section-header">Why Choose Us</h1>
+        <div class="services">
+          <div class="service-content">
+            <span><i class="fa-solid fa-bowl-food"></i></span>
+            <h2>Quality Ingredient</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio
+              quos tempora sint sequi autem porro totam deserunt.
+            </p>
+          </div>
+          <div class="service-img">
+            <img src="./images/logo.jpg" alt="hi" />
+          </div>
+
+          <div class="service-img">
+            <img src="./images/logo.jpg" alt="hi" />
+          </div>
+          <div class="service-content">
+            <span><i class="fa-solid fa-truck"></i></span>
+            <h2>Quality Ingredient</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio
+              quos tempora sint sequi autem porro totam deserunt.
+            </p>
+          </div>
+
+          <div class="service-content">
+            <span><i class="fa-solid fa-utensils"></i></span>
+            <h2>Quality Ingredient</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio
+              quos tempora sint sequi autem porro totam deserunt.
+            </p>
+          </div>
+          <div class="service-img">
+            <img src="./images/logo.jpg" alt="hi" />
+          </div>
+        </div>
+      </section>
+
+      <!--COntact us-->
+      <section class="contact-us section" id="contact">
+        <h1 class="section-header">Contact US</h1>
+        <div class="contact-container">
+          <div class="message">
+            <h2 class="message-head">Get in Touch</h2>
+            <p class="message-para">
+              Got a question , feedback , or craving? <br />
+              We'd love to hear from you! Whether you're ordering your favorite
+              meal, booking ahead , or just saying hi - our team is ready to
+              serve you fresh and fast
+            </p>
+            <ul>
+              <li>
+                <span></span>
+                <a
+                  href="https://www.google.com/maps/place/Best+Brain+International+and+Junior+High+School,+Ampabame,+Kumasi/@6.7486468,-1.6585494,15z/data=!4m15!1m8!3m7!1s0xfdbbd62e6053647:0x3ee69e0c6d1c8fba!2sKronum-Abuohia,+Kumasi!3b1!8m2!3d6.7479623!4d-1.6505672!16s%2Fg%2F11g_qs2dv!3m5!1s0xfdbbd08f94a876d:0xe34adc55a288322c!8m2!3d6.7516334!4d-1.6560726!16s%2Fg%2F11fj6pyscd?entry=ttu&g_ep=EgoyMDI1MTAxMi4wIKXMDSoASAFQAw%3D%3D"
+                  >HumpsPub , Kronum - Kumasi, Ghana</a
+                >
+              </li>
+              <li>
+                <span></span>
+                <a href="tel:+0591655713">0591655713</a>
+              </li>
+              <li>
+                <span></span>
+                <a href="mailto:yawhumps00233@gmail.com">yawhumps@gmail.com</a>
+              </li>
+              <li>Monday - Sunday: 9:00 AM - 10:00 PM</li>
+            </ul>
+            <div class="socials">
+              <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+              <a href=""><i class="fa-brands fa-telegram"></i></a>
+              <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+
+          <div class="form">
+            <form>
+              <div class="form-fields">
+                <div class="field">
+                  <label for="fname">Full Name</label>
+                  <input type="text" id="fname" placeholder="John Smith" />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="fname"
+                    placeholder="example@example.com"
+                  />
+                </div>
+                <div class="field me">
+                  <label for="message">Mesage</label>
+                  <textarea
+                    name=""
+                    id=""
+                    placeholder="Leave a message"
+                  ></textarea>
+                </div>
+              </div>
+              <button type="submit" class="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="logo">
+        <img src="./images/logo.jpg" alt="logo" />
+        <h1>Humps<span>Pub</span></h1>
+      </div>
+      <div class="socials">
+        <a href="https://wa.me/+233257031581?text=hello" target="_blank"
+          ><i class="fa-brands fa-whatsapp"></i
+        ></a>
+        <a href=""><i class="fa-brands fa-telegram"></i></a>
+        <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <p>&copy;Copyright reserved.</p>
+    </footer>
+  </body>
+</html>
